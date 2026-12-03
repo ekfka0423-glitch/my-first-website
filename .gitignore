@@ -1,3 +1,7 @@
+# MCP / Claude local settings
+.mcp.json
+.claude/
+
 # Logs
 logs
 *.log
@@ -8,15 +12,26 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+package-lock.json
 dist
 dist-ssr
 *.local
+
+# Cache
+.cache/
+.vite/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj
